@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#090b09" />
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+  <title>My Dystopia — XCSQIIZY</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="home-page home-v4 intro-locked">
+  <section class="intro intro-v4" id="intro" aria-label="Opening sequence">
+    <div class="intro__signal" id="introSignal" aria-hidden="true">
+      <video id="logoSignal" muted playsinline preload="auto">
+        <source src="assets/videos-new/xcsqiizy-signal.mp4" type="video/mp4" />
+      </video>
+      <span class="intro__repeat" id="signalCount">01 / 05</span>
+    </div>
+
+    <div class="intro__copy" id="introCopy" aria-live="polite">
+      <div class="typed-art typed-art--welcome" id="introWelcome" role="img" aria-label="Welcome to my brain bruh.">
+        <img src="assets/type/intro-welcome.png" alt="" />
+      </div>
+      <div class="typed-art typed-art--artist" id="introArtist" role="img" aria-label="XCSQIIZY">
+        <img src="assets/type/intro-artist.png" alt="" />
+      </div>
+      <div class="intro__dystopia" id="introDystopia">
+        <div class="typed-art typed-art--title" id="introTitle" role="img" aria-label="My Dystopia">
+          <img src="assets/type/intro-title.png" alt="" />
+        </div>
+        <div class="typed-art typed-art--body" id="introStatement" role="img" aria-label="I don't think I understand the world properly, so I'm trying to build one on my own. Here's a peek into my brain.">
+          <img src="assets/type/intro-statement.png" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <button class="gate-key gate-key--intro" id="introGate" type="button" data-mode="skip" aria-label="Skip opening animation">
+      <span class="gate-key__face">
+        <img id="introGateArt" src="assets/type-v4/skip.png" alt="SKIP" />
+      </span>
+    </button>
+  </section>
+
+  <main id="main" class="home-v4__main" aria-label="XCSQIIZY homepage">
+    <picture class="home-v4__backdrop" aria-hidden="true">
+      <source media="(max-width: 720px)" srcset="assets/images-v4/home-backdrop-mobile.png" />
+      <img src="assets/images-v4/home-backdrop-desktop.png" alt="" />
+    </picture>
+    <div class="home-v4__veil" aria-hidden="true"></div>
+    <div class="home-v4__grain" aria-hidden="true"></div>
+
+    <a class="home-v4__mark" href="index.html" aria-label="My Dystopia home">
+      <img src="assets/type/wordmark-light.png" alt="XCSQIIZY" />
+    </a>
+
+    <section class="home-v4__content">
+      <div class="home-v4__copy">
+        <h1 class="home-v4__identity-text">I'M XCSQIIZY</h1>
+        <p class="home-v4__kicker">an experimental creative based in Ghana.</p>
+        <p class="home-v4__summary-text">I make films and build worlds from feeling, fashion, music and whatever I am trying to understand. I usually lean toward experimental visuals and ideas with texture, tension and personality.</p>
+      </div>
+
+      <nav class="key-nav" aria-label="Explore My Dystopia">
+        <a class="keyboard-key" href="worlds.html">
+          <span class="keyboard-key__face">
+            <img class="keyboard-key__label" src="assets/type-v4/key-world.png" alt="WORLD" />
+            <img class="keyboard-key__caption" src="assets/type-v4/key-world-caption.png" alt="Films" />
+          </span>
+        </a>
+        <a class="keyboard-key" href="moresqiizy.html">
+          <span class="keyboard-key__face">
+            <img class="keyboard-key__label" src="assets/type-v4/key-moresqiizy.png" alt="MORESQIIZY" />
+            <img class="keyboard-key__caption" src="assets/type-v4/key-moresqiizy-caption.png" alt="Beyond film" />
+          </span>
+        </a>
+        <a class="keyboard-key" href="contact.html">
+          <span class="keyboard-key__face">
+            <img class="keyboard-key__label" src="assets/type-v4/key-contact.png" alt="CONTACT" />
+            <img class="keyboard-key__caption" src="assets/type-v4/key-contact-caption.png" alt="Let's make something strange" />
+          </span>
+        </a>
+      </nav>
+    </section>
+
+    <p class="home-v4__micro">MY DYSTOPIA / ACCRA, GHANA / 2026</p>
+  </main>
+
+  <script src="assets/shared.js"></script>
+  <script src="assets/home.js"></script>
+</body>
+</html>

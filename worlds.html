@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0d09" />
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+  <title>World — My Dystopia</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="worlds-page v2-page">
+  <header class="v2-header v2-header--world">
+    <a class="wordmark wordmark--art" href="index.html"><img src="assets/type/wordmark-light.png" alt="XCSQIIZY" /></a>
+    <nav class="v2-nav" aria-label="Primary navigation">
+      <a class="is-active" href="worlds.html"><img src="assets/type/nav-world-light.png" alt="WORLD" /></a>
+      <a href="moresqiizy.html"><img src="assets/type-new/nav-moresqiizy-light.png" alt="MORESQIIZY" /></a>
+      <a href="contact.html"><img src="assets/type-new/nav-contact-light.png" alt="CONTACT" /></a>
+    </nav>
+  </header>
+
+  <section class="world-intro" id="worldIntro" aria-label="World introduction">
+    <div class="v2-texture" aria-hidden="true"></div>
+    <h1 class="sr-only">World</h1>
+    <img class="world-intro__title-art" src="assets/type/world-intro-title.png" alt="WORLD" />
+    <img class="world-intro__line-art" src="assets/type/world-intro-line.png" alt="Every film is a place I was in." />
+    <button class="gate-key gate-key--world" id="worldGate" type="button" data-mode="skip" aria-label="Skip World animation">
+      <span class="gate-key__face"><img id="worldGateArt" src="assets/type-v4/skip.png" alt="SKIP" /></span>
+    </button>
+  </section>
+
+  <main class="v3-world-browser" id="worldBrowser" aria-label="Film worlds">
+    <div class="v2-texture" aria-hidden="true"></div>
+    <div class="v3-world-topline">
+      <span>MY DYSTOPIA / WORLD</span>
+      <span id="worldCounter">01 / 03</span>
+    </div>
+
+    <div class="v3-world-stage" id="worldStage" tabindex="0" aria-live="polite"></div>
+
+    <div class="v3-world-controls" aria-label="World navigation">
+      <button id="worldPrev" type="button" aria-label="Previous film">←</button>
+      <p>SWIPE / DRAG / USE ARROWS</p>
+      <button id="worldNext" type="button" aria-label="Next film">→</button>
+    </div>
+    <div class="v3-world-progress" id="worldProgress" aria-hidden="true"></div>
+  </main>
+
+  <script src="assets/shared.js"></script>
+  <script src="assets/worlds.js"></script>
+</body>
+</html>
